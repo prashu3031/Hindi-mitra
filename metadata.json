@@ -1,0 +1,6 @@
+{
+  "name": "Hindi Mitra",
+  "description": "Easy Hindi for Everyone — Interactive offline-ready Hindi learning & teaching app with Tamil and English translations, Hindi audio pronunciation, 6 curriculum levels, 12 practice activities, conversations, stories, dictionary, and teacher mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Hindi Mitra</string>
+    <string name="app_tagline">Easy Hindi for Everyone</string>
+    <string name="app_tagline_tamil">எல்லோருக்கும் எளிய இந்தி</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_stories_talk">Stories</string>
+    <string name="nav_dictionary">Dictionary</string>
+    <string name="action_progress">Progress</string>
+    <string name="action_teacher">Teacher Mode</string>
+    <string name="action_settings">Settings</string>
+    <string name="cd_speak_hindi">Listen to Hindi pronunciation</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_record">Record your pronunciation</string>
+    <string name="cd_play_recording">Play your recording</string>
+    <string name="cd_hero_banner">Hindi Mitra courtyard study illustration</string>
+    <string name="cd_stories_banner">Hindi stories twilight peacock illustration</string>
+    <string name="cd_teacher_banner">Teacher classroom desk illustration</string>
+    <string name="reminder_channel_name">Daily Hindi Reminder</string>
+    <string name="reminder_channel_desc">Friendly daily reminder to practice Hindi with Hindi Mitra</string>
+    <string name="reminder_title">Namaste! Time for Hindi Mitra</string>
+    <string name="reminder_body">Practice a few Hindi words today and keep your learning streak alive.</string>
+</resources>
